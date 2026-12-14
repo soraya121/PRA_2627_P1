@@ -29,6 +29,9 @@ bin/testCircle: testCircle.cpp Circle.o Shape.o Point2D.o
 	mkdir -p bin
 	g++ -o bin/testCircle testCircle.o Circle.o Shape.o Point2D.o
 
+Rectangle.o: Rectangle.cpp Rectangle.h Shape.h Point2D.h
+	g++ -Wall -g -c Rectangle.cpp
+
 clean:
 	rm -r *.o *.gch *.pch bin
 
