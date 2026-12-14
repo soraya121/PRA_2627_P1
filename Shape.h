@@ -18,6 +18,6 @@ class Shape {
 	virtual double perimeter() const;
 	virtual void translate(double incX, double incY);
 	virtual void print();
-}
+};
 
 #endif
