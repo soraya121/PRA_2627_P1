@@ -23,7 +23,7 @@ class Rectangle : public Shape {
         	double perimeter() const override;
         	void translate(double incX, double incY) override;
         	void print() override;
-		friend std::ostream& operator<<(ostream &out, const Rectangle &r);
+		friend std::ostream& operator<<(std::ostream &out, const Rectangle &r);
 
 	private:
 		static bool check(Point2D* vertices);
