@@ -32,6 +32,11 @@ bin/testCircle: testCircle.cpp Circle.o Shape.o Point2D.o
 Rectangle.o: Rectangle.cpp Rectangle.h Shape.h Point2D.h
 	g++ -Wall -g -c Rectangle.cpp
 
+bin/testRectangle: testRectangle.cpp Rectangle.o Shape.o Point2D.o
+	g++ -Wall -g -c testRectangle.cpp
+	mkdir -p bin
+	g++ -Wall -g -o bin/testRectangle testRectangle.o Rectangle.o Shape.o Point2D.o
+
 clean:
 	rm -r *.o *.gch *.pch bin
 
