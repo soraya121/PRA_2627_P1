@@ -24,6 +24,11 @@ Shape.o: Shape.cpp Shape.h Point2D.h
 Circle.o: Circle.cpp Circle.h Shape.h Point2D.h
 	g++ -Wall -g -c Circle.cpp
 
+bin/testCircle: testCircle.cpp Circle.o Shape.o Point2D.o
+	g++ -c testCircle.cpp
+	mkdir -p bin
+	g++ -o bin/testCircle testCircle.o Circle.o Shape.o Point2D.o
+
 clean:
 	rm -r *.o *.gch *.pch bin
 
