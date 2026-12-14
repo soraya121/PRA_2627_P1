@@ -5,7 +5,7 @@
 #include "Shape.h"
 #include "Point2D.h"
 
-class Rectangle : ??? {
+class Rectangle : public Shape {
 	protected: 
 		Point2D* vs;
 	public: 
