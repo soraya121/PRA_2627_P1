@@ -77,7 +77,7 @@ void ListArray<T>::insert (int pos, T e) {
 	for (int i = n; i > pos; --i) {
 		arr[i] = arr[i -1];
 	}
-	arr[pos] = 0;
+	arr[pos] = e;
 	++n;
 }
 

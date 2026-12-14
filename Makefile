@@ -48,6 +48,11 @@ bin/testSquare: testSquare.cpp Square.o Rectangle.o Shape.o Point2D.o
 Drawing.o: Drawing.cpp Drawing.h Shape.h Circle.h Square.h
 	g++ -Wall -g -c Drawing.cpp
 
+bin/testDrawing: testDrawing.cpp Drawing.o Square.o Rectangle.o Circle.o Shape.o Point2D.o
+	g++ -c testDrawing.cpp
+	mkdir -p bin
+	g++ -o bin/testDrawing testDrawing.o Drawing.o Square.o Rectangle.o Circle.o Shape.o Point2D.o
+
 clean:
 	rm -r *.o *.gch *.pch bin
 
